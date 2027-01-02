@@ -8,6 +8,6 @@ Anyone can download the test preview. Sign-in requires an invited Google account
 2. Open the downloaded file. Choose **Update** if you already have the connected preview. The offline Shop app is separate.
 3. Sign in with your invited account. Use sample data only. Approved changes affect shared inventory.
 
-[Version 0.11.0 (build 34)](https://github.com/shashankv762/StockMaster-Android/releases/tag/v0.11.0-preview.34) adds stockout and arrival estimates, optional manager notifications and delivery count checks. Managers on upgraded services can set limits for automatic refill requests. Hub approval is still required.
+[Version 0.11.1 (build 35)](https://github.com/shashankv762/StockMaster-Android/releases/tag/v0.11.1-preview.35) shows managers when automatic refill checks are ready, starting or delayed. On a stocked item, choose **AI agent → Set automatic request** to configure a limit. Automatic requests require a full day of history and recent demand. A hub manager still approves transfers. Checks pause when the service sleeps and resume when it starts.
 
 To request access or check web availability, visit the [StockMaster section on Validore](https://validore.tech/#stockmaster).
